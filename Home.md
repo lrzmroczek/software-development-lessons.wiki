@@ -2,7 +2,9 @@
 
 This wiki describes how to build and serve this repository as a website.
 
-## Local Testing
+# Build and Serve Site
+
+## Locally
 
 To test building and serving this site locally, use the following:
 
@@ -20,7 +22,7 @@ mkdocs serve
 
 View the served site at http://localhost:8000/
 
-## GitHub Pages Setup
+## GitHub Pages
 
 To publish as a website to GitHub pages:
 
